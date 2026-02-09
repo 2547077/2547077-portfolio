@@ -1,0 +1,1 @@
+I learnt how to create a website using html. I also learnt how clone  repository on my local machine, add files change them and then add them. I also learnt how to make a footer in a website, i did not know how to do that before
